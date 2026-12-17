@@ -1,0 +1,151 @@
+name,phone,zip,household_size,primary_language,service_type,join_date,last_pickup,active_last_90d,needs_review,notes
+Ana Garcia,(425) 555-5012,,,Vietnamese,Hot meal,2023-12-08,2025-09-29,False,missing zip; missing/invalid household size,
+Ana Hernandez,(206) 555-8030,98122,7,Spanish,Hot meal,2026-03-04,2026-08-23,False,,
+Ana Huang,(206) 555-3881,98101,6,,Hot meal,2023-09-04,2025-09-24,False,note says moved - confirm,moved? confirm
+Ana Johnson,(425) 555-7744,98101,5,Mandarin,Home delivery,2022-07-11,2025-12-12,False,,needs interpreter
+Ana Lee,,98105,1,English,Food box,2022-06-21,2026-04-09,False,missing/incomplete phone,
+Ana Lopez,,,7,Cantonese,Food box,2023-12-26,2025-02-27,False,missing/incomplete phone; missing zip,
+Ana Martinez,(425) 555-4727,98108,,Cantonese,Hot meal,2024-12-03,2026-03-24,False,missing/invalid household size,
+Ana Nguyen,(425) 555-2584,98108,,Spanish,Food box,2024-11-10,2025-08-21,False,missing/invalid household size,
+Ana Pham,(206) 555-4116,98122,5,Mandarin,Food box,2026-05-14,2026-10-22,True,,
+Ana Smith,(206) 555-7916,98133,2,Cantonese,Hot meal,2023-08-07,2026-06-01,False,,limited mobility
+Ana Wong,(425) 555-1251,98101,2,Cantonese,Food box,2026-10-25,2026-12-06,True,,
+Carlos Huang,(206) 555-1488,98104,3,Mandarin,Food box,2022-08-22,2026-05-11,False,,vegetarian
+Carlos Lam,(425) 555-6546,98133,,Spanish,Home delivery,2026-08-19,2026-09-12,False,missing/invalid household size,
+Carlos Lee,,98118,3,Mandarin,Food box,2024-07-01,2026-08-25,False,missing/incomplete phone; note says moved - confirm,moved? confirm
+Carlos Martinez,(425) 555-3170,98108,2,English,Home delivery,2024-07-09,2025-07-26,False,,limited mobility
+Carlos Nguyen,,,2,Mandarin,Hot meal,2026-09-11,,False,missing/incomplete phone; missing zip,limited mobility
+Carlos Pham,(425) 555-4241,,2,Spanish,Food box,2022-03-08,2025-02-16,False,missing zip,
+Carlos Smith,,,2,Mandarin,Home delivery,2025-03-14,2026-03-25,False,missing/incomplete phone; missing zip,no pork
+David Garcia,(206) 555-5011,98105,7,Vietnamese,Food box,2022-05-30,2023-02-12,False,,vegetarian
+David Hernandez,(206) 555-5040,98101,6,Spanish,Home delivery,2024-11-07,2025-12-26,False,,vegetarian
+David Huang,(206) 555-9548,98125,3,Spanish,Hot meal,2024-07-08,2026-03-22,False,,limited mobility
+David Lam,(425) 555-9337,98101,3,Cantonese,Hot meal,2024-10-10,2025-12-30,False,,needs interpreter
+David Liu,(425) 555-7078,98125,6,Cantonese,Food box,2022-10-07,2026-11-17,True,,needs interpreter
+David Lopez,(206) 555-5986,98105,2,Mandarin,Hot meal,2022-02-14,2023-08-26,False,,vegetarian
+David Nguyen,(425) 555-7798,98108,6,Mandarin,Food box,2026-04-27,2026-06-13,False,,limited mobility
+David Pham,(425) 555-3503,98101,3,Mandarin,Home delivery,2025-04-14,2026-01-29,False,,no pork
+David Smith,(425) 555-2395,98118,2,Spanish,Home delivery,2023-10-04,2024-08-21,False,,limited mobility
+Grace Garcia,,98118,2,Cantonese,Food box,2025-08-13,2025-11-30,False,missing/incomplete phone,
+Grace Johnson,(425) 555-9900,,3,Spanish,Hot meal,2024-08-14,2026-02-23,False,missing zip,
+Grace Lee,(425) 555-3434,98105,6,Spanish,Home delivery,2025-09-18,2026-11-30,True,,
+Grace Lopez,(206) 555-5720,,3,Vietnamese,Hot meal,2024-11-12,2025-06-05,False,missing zip,
+Grace Martinez,(425) 555-4335,98125,3,Spanish,Food box,2024-10-29,2026-02-19,False,,
+Grace Pham,(206) 555-4946,,2,Mandarin,Hot meal,2024-05-09,2026-05-01,False,missing zip,
+Grace Wang,,,4,English,Hot meal,2024-11-03,2026-11-04,True,missing/incomplete phone; missing zip,
+Grace Zhang,(206) 555-1996,98105,4,Cantonese,Food box,2026-05-27,2026-09-17,False,,
+Hao Chen,,98122,3,Spanish,Home delivery,2024-03-31,2026-05-13,False,missing/incomplete phone,
+Hao Lee,(425) 555-9977,98104,3,Mandarin,Home delivery,2024-09-06,2025-05-31,False,note says moved - confirm,moved? confirm
+Hao Lopez,(425) 555-6280,98133,3,Mandarin,Food box,2025-07-21,2026-10-05,True,,vegetarian
+Hao Pham,(425) 555-4595,98178,4,Spanish,Home delivery,2022-04-04,,False,,needs interpreter
+Hao Smith,(206) 555-3068,98105,2,Spanish,Food box,2022-06-19,2025-06-01,False,,limited mobility
+Hao Tran,,98104,7,Mandarin,Food box,2025-02-28,,False,missing/incomplete phone,no pork
+Hao Wang,,98133,3,Spanish,Food box,2025-08-15,2026-06-06,False,missing/incomplete phone,
+Hao Wong,(425) 555-9976,98105,2,Vietnamese,Hot meal,2022-10-14,2025-07-16,False,,limited mobility
+Hoa Huang,(425) 555-1887,,2,,Home delivery,2022-06-03,2025-12-23,False,missing zip,
+Hoa Johnson,(206) 555-3868,98104,7,English,Food box,2025-04-04,2025-09-01,False,,vegetarian
+Hoa Lam,(425) 555-7785,98178,3,Vietnamese,Food box,2025-08-27,,False,,
+Hoa Lopez,(425) 555-8749,98101,4,Cantonese,Food box,2024-12-07,2026-04-14,False,note says moved - confirm,moved? confirm
+Hoa Pham,,98101,2,Cantonese,Food box,2025-02-16,2026-01-02,False,missing/incomplete phone,no pork
+Hoa Smith,(206) 555-3662,98118,4,Mandarin,Home delivery,2024-11-28,2025-09-12,False,,
+Hoa Tran,(206) 555-8269,98118,3,English,Food box,2022-01-14,,False,,
+Hoa Wong,(206) 555-7311,,3,Mandarin,Home delivery,2025-05-19,2025-10-15,False,missing zip,needs interpreter
+Hoa Zhang,,,5,Cantonese,Food box,2023-03-10,2026-06-28,False,missing/incomplete phone; missing zip,limited mobility
+James Hernandez,(206) 555-3803,,3,Mandarin,Home delivery,2026-01-02,2026-03-20,False,missing zip,vegetarian
+James Martinez,,,4,Cantonese,Hot meal,2024-02-04,,False,missing/incomplete phone; missing zip,
+James Smith,(425) 555-4674,98104,4,Vietnamese,Home delivery,2022-04-11,2026-03-09,False,,
+James Tran,(425) 555-2501,98125,3,Spanish,Food box,2023-10-02,2024-09-06,False,,vegetarian
+Jose Chen,(206) 555-1821,,5,Spanish,Hot meal,2026-08-25,2026-11-25,True,missing zip,vegetarian
+Jose Lopez,(425) 555-3068,98125,5,Mandarin,Food box,2024-11-22,2025-08-11,False,note says moved - confirm,moved? confirm
+Jose Nguyen,(425) 555-5533,98104,,Cantonese,Food box,2025-05-18,2026-06-02,False,missing/invalid household size,
+Jose Wang,(206) 555-5088,98125,2,Cantonese,Hot meal,2022-03-06,,False,,
+Jun Hernandez,(206) 555-2876,98125,6,Vietnamese,Home delivery,2024-12-16,2026-02-18,False,,
+Jun Huang,,,6,Vietnamese,Food box,2025-11-08,2026-11-07,True,missing/incomplete phone; missing zip,
+Jun Johnson,,98125,,Spanish,Food box,2024-03-01,2026-12-06,True,missing/incomplete phone; missing/invalid household size,needs interpreter
+Jun Liu,,98178,7,English,Food box,2022-12-08,2025-07-18,False,missing/incomplete phone,no pork
+Jun Martinez,,98105,4,Mandarin,Food box,2022-04-14,2026-09-15,False,missing/incomplete phone; note says moved - confirm,moved? confirm
+Jun Pham,(425) 555-8953,98118,6,Mandarin,Hot meal,2026-03-03,2026-08-22,False,,vegetarian
+Jun Wong,,98178,5,English,Food box,2024-10-25,2025-11-21,False,missing/incomplete phone,
+Lan Chen,,98108,,,Home delivery,2023-03-24,2025-09-10,False,missing/incomplete phone; missing/invalid household size,limited mobility
+Lan Lee,(206) 555-4143,98144,4,Spanish,Food box,2025-08-31,2026-05-10,False,,
+Lan Martinez,,98104,3,Vietnamese,Food box,2026-03-28,2026-10-28,True,missing/incomplete phone,vegetarian
+Lan Tran,,,2,Cantonese,Hot meal,2026-01-15,2026-11-20,True,missing/incomplete phone; missing zip,needs interpreter
+Lan Wang,,,3,Spanish,Hot meal,2022-07-25,2024-06-16,False,missing/incomplete phone; missing zip,
+Lan Wong,(206) 555-9889,98105,4,Mandarin,Hot meal,2022-06-09,,False,,vegetarian
+Lin Garcia,(206) 555-2402,,,Spanish,Food box,2026-05-21,2026-08-15,False,missing zip; missing/invalid household size,
+Lin Liu,,98118,,Spanish,Food box,2023-05-16,2024-03-10,False,missing/incomplete phone; missing/invalid household size,vegetarian
+Lin Lopez,(425) 555-3426,98144,2,Mandarin,Home delivery,2023-09-23,2026-07-13,False,,
+Lin Martinez,(425) 555-4611,98105,7,Mandarin,Food box,2024-07-30,2026-10-29,True,,
+Linda Hernandez,(206) 555-2776,98133,4,Cantonese,Home delivery,2026-02-21,2026-10-19,True,note says moved - confirm,moved? confirm
+Linda Huang,(425) 555-5552,98118,3,English,Home delivery,2024-06-13,2026-09-13,False,,limited mobility
+Linda Liu,,,5,Mandarin,Hot meal,2024-11-07,2025-09-14,False,missing/incomplete phone; missing zip,
+Linda Lopez,,,7,Mandarin,Food box,2024-11-28,2026-10-23,True,missing/incomplete phone; missing zip; note says moved - confirm,moved? confirm
+Linda Pham,(206) 555-2229,98118,1,Cantonese,Hot meal,2025-11-03,2026-07-23,False,,limited mobility
+Luis Garcia,(425) 555-5712,98125,6,Mandarin,Hot meal,2024-07-16,,False,,
+Luis Huang,(425) 555-2341,98105,1,Vietnamese,Food box,2023-08-11,2023-11-25,False,,
+Luis Johnson,(425) 555-8007,,1,Mandarin,Food box,2024-03-15,2026-12-04,True,missing zip; note says moved - confirm,moved? confirm
+Luis Lam,(206) 555-2070,98144,5,Mandarin,Food box,2023-06-22,2026-03-14,False,,
+Luis Lopez,(206) 555-8708,98122,5,English,Food box,2026-10-08,2026-10-20,True,,
+Luis Nguyen,(206) 555-6155,98118,5,Cantonese,Hot meal,2023-09-28,2026-11-17,True,,no pork
+Luis Pham,(425) 555-1916,98118,1,Vietnamese,Home delivery,2025-10-22,2026-08-22,False,,vegetarian
+Luis Smith,(206) 555-1977,98118,3,Spanish,Food box,2026-07-08,2026-08-05,False,,no pork
+Luis Zhang,(206) 555-2235,98105,6,Mandarin,Hot meal,2023-05-27,,False,,
+Maria Hernandez,(206) 555-3955,98178,3,English,Home delivery,2024-11-21,,False,,needs interpreter
+Maria Huang,(425) 555-2729,98144,4,Spanish,Hot meal,2024-05-28,2026-11-20,True,,vegetarian
+Maria Johnson,(425) 555-1858,98118,4,,Food box,2022-07-27,2024-10-26,False,,
+Maria Lee,(206) 555-3200,98178,2,English,Hot meal,2025-01-04,2025-02-12,False,,no pork
+Maria Liu,,,1,,Hot meal,2022-05-07,2026-06-15,False,missing/incomplete phone; missing zip,
+Maria Nguyen,(206) 555-4750,98104,1,Vietnamese,Food box,2024-11-21,2026-01-26,False,,no pork
+Maria Wong,(206) 555-6967,,2,English,Home delivery,2025-08-20,2026-03-19,False,missing zip,
+Mei Garcia,(425) 555-5892,98144,4,Spanish,Hot meal,2024-02-19,2025-11-28,False,,no pork
+Mei Huang,(425) 555-1536,98101,4,Mandarin,Hot meal,2026-02-12,2026-10-10,True,,
+Mei Lam,(425) 555-1282,98104,3,Mandarin,Food box,2026-08-30,2026-11-19,True,,limited mobility
+Mei Lopez,(206) 555-9229,98133,4,English,Hot meal,2025-07-09,2025-10-28,False,,
+Mei Martinez,,98108,3,English,Food box,2023-11-17,2025-09-21,False,missing/incomplete phone; note says moved - confirm,moved? confirm
+Mei Pham,(206) 555-8541,98108,3,Vietnamese,Food box,2026-08-04,2026-10-10,True,,limited mobility
+Mei Smith,(206) 555-5861,98118,1,Spanish,Hot meal,2024-03-26,2026-12-09,True,,
+Mei Tran,(206) 555-7248,98133,,Spanish,Food box,2024-11-17,2025-03-20,False,missing/invalid household size,
+Mei Zhang,(425) 555-5397,98108,3,Vietnamese,Food box,2023-05-13,2025-12-02,False,,vegetarian
+Minh Hernandez,(425) 555-7086,,,Spanish,Hot meal,2025-04-28,2026-02-19,False,missing zip; missing/invalid household size,
+Minh Huang,,98133,,,Hot meal,2023-12-06,2026-09-18,True,missing/incomplete phone; missing/invalid household size,
+Minh Johnson,,,1,Mandarin,Home delivery,2024-07-07,2026-04-30,False,missing/incomplete phone; missing zip,
+Minh Lam,(425) 555-1845,98118,3,Spanish,Food box,2024-01-23,2026-09-23,True,,
+Minh Lee,(425) 555-5097,98105,3,Mandarin,Home delivery,2024-07-14,2025-09-20,False,,no pork
+Minh Pham,(206) 555-1659,98104,3,Mandarin,Food box,2024-02-04,2026-11-14,True,,
+Minh Smith,(425) 555-2099,98104,,Mandarin,Food box,2023-10-30,2026-08-31,False,missing/invalid household size,limited mobility
+Minh Wong,(425) 555-9785,98108,1,Mandarin,Food box,2022-01-11,2026-11-01,True,,limited mobility
+Ping Chen,(425) 555-8238,98105,3,Spanish,Food box,2022-04-21,2026-07-28,False,,limited mobility
+Ping Garcia,,98118,5,,Food box,2025-01-15,2026-12-05,True,missing/incomplete phone,
+Ping Huang,(425) 555-2494,98105,4,Cantonese,Home delivery,2022-04-05,,False,,
+Ping Lee,(425) 555-8843,98105,4,Mandarin,Food box,2024-03-06,2026-06-23,False,,
+Ping Liu,(425) 555-4593,98118,,Spanish,Food box,2026-04-19,2026-10-12,True,missing/invalid household size; note says moved - confirm,moved? confirm
+Ping Lopez,(425) 555-9728,98144,4,Mandarin,Home delivery,2022-03-02,2025-10-18,False,,
+Ping Martinez,(206) 555-1750,98125,3,Vietnamese,Food box,2025-07-17,2026-03-23,False,,needs interpreter
+Ping Tran,(425) 555-9254,98118,7,Mandarin,Hot meal,2022-04-22,2024-10-26,False,,
+Sofia Garcia,(206) 555-7528,98108,,English,Food box,2025-11-26,2026-05-18,False,missing/invalid household size,
+Sofia Johnson,(425) 555-8956,98105,3,English,Food box,2022-09-09,,False,,vegetarian
+Sofia Lam,,98104,2,Spanish,Home delivery,2022-07-30,2023-07-15,False,missing/incomplete phone,
+Sofia Pham,,98104,7,Spanish,Food box,2026-08-28,2026-11-25,True,missing/incomplete phone,
+Sofia Smith,,98122,3,Spanish,Food box,2025-08-26,2026-09-28,True,missing/incomplete phone,
+Sofia Tran,(425) 555-5554,,4,Mandarin,Home delivery,2025-04-03,2026-06-09,False,missing zip,vegetarian
+Sofia Wang,,98122,,Mandarin,Food box,2023-11-10,2026-06-10,False,missing/incomplete phone; missing/invalid household size,
+Sofia Zhang,(425) 555-6511,98104,5,Vietnamese,Food box,2023-05-31,2026-10-27,True,,needs interpreter
+Thu Hernandez,(206) 555-6147,98118,,Cantonese,Food box,2025-07-08,2026-07-04,False,missing/invalid household size,needs interpreter
+Thu Huang,,98118,6,English,Home delivery,2022-06-29,2024-07-24,False,missing/incomplete phone; note says moved - confirm,moved? confirm
+Thu Lam,(206) 555-2121,98118,3,English,Food box,2025-02-06,2026-04-01,False,,
+Thu Liu,,98118,7,Spanish,Home delivery,2025-02-01,2026-07-11,False,missing/incomplete phone,
+Thu Lopez,(425) 555-6873,98108,4,Mandarin,Hot meal,2023-02-25,2025-09-27,False,,
+Thu Nguyen,,98118,,Mandarin,Food box,2025-02-03,2026-01-28,False,missing/incomplete phone; missing/invalid household size,
+Thu Pham,(206) 555-8606,,3,Spanish,Food box,2024-10-01,,False,missing zip,
+Thu Smith,,98118,2,Spanish,Food box,2026-02-08,2026-04-13,False,missing/incomplete phone,
+Thu Tran,(206) 555-4138,98118,,Mandarin,Hot meal,2024-03-12,2025-12-03,False,missing/invalid household size,
+Thu Wang,(425) 555-5438,98178,,Mandarin,Food box,2025-08-18,2026-08-10,False,missing/invalid household size,vegetarian
+Thu Zhang,(425) 555-2020,98118,4,Cantonese,Food box,2023-03-04,2026-08-21,False,,
+Wei Chen,(206) 555-1152,98105,7,English,Food box,2023-02-22,2025-02-17,False,,
+Wei Hernandez,,,5,Spanish,Food box,2025-04-26,2026-10-27,True,missing/incomplete phone; missing zip,
+Wei Huang,(206) 555-7291,98105,,Mandarin,Food box,2024-02-23,2025-11-15,False,missing/invalid household size,
+Wei Lam,(206) 555-1472,98125,7,Vietnamese,Food box,2024-04-23,2026-04-11,False,,
+Wei Lee,(425) 555-5460,98122,,Spanish,Food box,2026-11-11,2026-12-03,True,missing/invalid household size,
+Wei Nguyen,(425) 555-4841,,4,Cantonese,Hot meal,2026-03-26,2026-09-20,True,missing zip,
+Wei Smith,(425) 555-9702,98122,7,Cantonese,Hot meal,2026-04-18,2026-11-30,True,,
+Wei Tran,(425) 555-2291,98122,3,Vietnamese,Home delivery,2026-05-02,2026-10-16,True,,needs interpreter

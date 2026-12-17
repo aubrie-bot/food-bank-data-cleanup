@@ -1,0 +1,168 @@
+name,phone,join_date,zip,household_size,primary_language,service_type,last_pickup,notes
+Grace Lee,425-555-3434,01/06/25,98105,6,espanol,Grocery Delivery,"Jun 15, 2026",
+Ana  Johnson,425.555.7744,"Jul 11, 2022",98101,5,Mandarin,Grocery Delivery,"Dec 12, 2025",needs interpreter
+Lan Lee,+1 206 555 4143,"Aug 31, 2025",98144,4,Spanish,food pantry,2026-05-10,
+jose lopez,425.555.3068,11/22/2024,98125,five,mandarin,FOOD BOX,08/11/25,moved? confirm
+grace johnson,425-555-9900,08/14/2024,,3,Spa,meal,2026-02-23,
+Maria  Johnson,+1 425 555 1858,"Jul 27, 2022",98118,4,,FOOD BOX,2024.10.26,
+Wei  Huang,+1 206 555 7291,02/23/2024,98105,,mandarin,Food box,2025.11.15,
+ Ana Nguyen ,425-555-2584,11/10/2024,98108,25,Spanish,Food box,"Aug 21, 2025",
+Ping  Tran,425-555-9254,2022-04-22,98118,7,Putonghua,Hot meal,"Oct 26, 2024",
+ Ping Huang ,425.555.2494,2022-04-05,98105-1234,4,cantonese,Grocery Delivery,2027-03-05,
+ Thu Hernandez ,206.555.6147,"Jul 08, 2025",98 118,0,cantonese,FOOD BOX,"Jul 04, 2026",needs interpreter
+grace pham,(206) 555-4946,05/09/24,,2,Mandarin,Hot Meals,2026-05-01,
+ Maria Nguyen ,2065554750,"Nov 21, 2024",98104,1 ppl,Viet,FOOD BOX,2026.01.26,no pork
+ Hoa Lam ,425.555.7785,08/27/2025,98178,3,tieng Viet,Pantry,,
+Grace Martinez,(425) 555-4335,2024.10.29,98125,3 ppl,espanol,food pantry,02/19/26,
+Carlos Lam,+1 425 555 6546,2026-08-19,98133-1234,,espanol,delivery,09/12/26,
+ Minh Lee ,555-5097,07/14/24,98105,3 ppl,mandarin,delivery,2025-09-20,no pork
+Maria  Lee,206.555.3200,"Jan 04, 2025",98178,2,EN,Hot meal,02/12/2025,no pork
+Lan  Wang,,07/25/2022,,three,Spanish,hot meals,06/16/24,
+ James Smith ,4255554674,"Apr 11, 2022",98 104,4,Vietnamese,Grocery Delivery,"Mar 09, 2026",
+maria hernandez,+1 206 555 3955,11/21/24,98178,3,English,Home delivery,,needs interpreter
+ Minh Johnson ,555-6310,07/07/24,9810,1,Mandarin,Home delivery,2026-04-30,
+"Zhang, Luis",+1 206 555 2235,2023-05-27,98105,6 people,Chinese,meal,,
+"Smith, Minh",425.555.2099,2023-10-30,98104-1234,0,Mandarin,Pantry,2026-08-31,limited mobility
+Maria  Huang,(425) 555-2729,"May 28, 2024",9814,4,Spanish,hot meals,2026-11-20,vegetarian
+Thu Zhang,(425) 555-2020,2023.03.04,98118,4,Cantonese,Pantry,2026-08-21,
+Hoa Johnson,2065553868,2022-07-19,98104,7,EN,Pantry,05/05/25,
+Hoa  Lam,(425) 555-7785,2026-04-29,98178,three,Viet,FOOD BOX,,
+MEI MARTINEZ,555-5232,11/17/2023,98 108,three,EN,FOOD BOX,09/21/25,moved? confirm
+"Chen, Lan",555-8449,2023.03.24,98108,,,delivery,09/10/25,limited mobility
+Hoa  Tran,(206) 555-8269,"Jan 14, 2022",98118,three,english,Pantry,,
+ANA SMITH,206.555.7916,08/07/2023,98133,2 people,cantonese,meal,06/01/2026,limited mobility
+THU LAM,206-555-2121,2025.02.06,98118,3 people,English,food pantry,"Apr 01, 2026",
+"Johnson, Hoa",,04/04/2025,98104,7 ppl,EN,Pantry,2025.09.01,vegetarian
+Ana  Garcia,425-555-5012,2023.12.08,,25,Vietnamese,hot meals,09/29/25,
+Hoa  Wong,206.555.7311,05/19/2025,9813,3,Chinese,Grocery Delivery,"Oct 15, 2025",needs interpreter
+Thu  Nguyen,,2025-02-03,98118-1234,25,mandarin,food pantry,"Jan 28, 2026",
+PING LEE,425-555-8843,03/06/24,98 105,4 ppl,mandarin,food pantry,06/23/26,
+Thu Pham,(206) 555-8606,"Oct 01, 2024",,3,Spanish,Pantry,,
+David Garcia,(206) 555-5011,2022.05.30,98105,7,tieng Viet,FOOD BOX,2023-02-12,vegetarian
+MARIA HUANG,(425) 555-2729,2022-06-18,98144,4,Spanish,hot meals,06/29/2024,no pork
+Jun Wong,,"Oct 25, 2024",98178,5 people,english,food pantry,2025-11-21,
+ Ana Huang ,206.555.3881,"Sep 04, 2023",98101,6,,meal,2025.09.24,moved? confirm
+Sofia Garcia,+1 206 555 7528,11/26/2025,98108,,EN,Food box,05/18/26,
+ Sofia Tran ,425-555-5554,"Apr 03, 2025",,4,Putonghua,Home delivery,2026-06-09,vegetarian
+Ana Johnson,425-555-7744,09/30/2024,98101,5,Mandarin,Deliv.,2027-03-05,
+Ping  Lee,(425) 555-8843,05/29/24,98105,4,mandarin,FOOD BOX,11/04/2025,
+"Garcia, Lin",+1 206 555 2402,05/21/2026,9811,,Spanish,FOOD BOX,2026.08.15,
+Hao  Lee,425.555.9977,09/06/24,98104,3,Chinese,Home delivery,05/31/25,moved? confirm
+Minh  Lam,+1 425 555 1845,01/23/24,98118,3,Spa,food pantry,09/23/2026,
+ Carlos Martinez ,425-555-3170,07/09/2024,98108,2 ppl,English,Deliv.,"Jul 26, 2025",limited mobility
+"Wong, Maria",206-555-6967,08/20/2025,,two,english,delivery,"Mar 19, 2026",
+Luis Smith,555-1977,"Jul 08, 2026",98118,3,espanol,Food box,"Aug 05, 2026",
+Hoa  Zhang,555-7779,03/10/2023,,5,Yue,FOOD BOX,2026.06.28,limited mobility
+Ana Lopez,,12/26/23,,7,Yue,FOOD BOX,"Feb 27, 2025",
+david liu,425-555-7078,10/07/22,,6,Cantonese,FOOD BOX,2026.11.17,
+Wei Lam,(206) 555-1472,04/23/24,98125-1234,seven,Vietnamese,food pantry,04/11/2026,
+CARLOS HUANG,206-555-1488,"Aug 22, 2022",98104-1234,3,mandarin,FOOD BOX,05/11/26,vegetarian
+David  Pham,+1 425 555 3503,2025-04-14,98 101,3,Putonghua,delivery,2026.01.29,no pork
+GRACE LOPEZ,(206) 555-5720,2024.11.12,9810,three,tieng Viet,hot meals,06/05/25,
+ Minh Lee ,+1 425 555 5097,10/04/2023,98 105,3,Putonghua,Deliv.,,no pork
+GRACE GARCIA,555-2527,2025-08-13,98118,2,cantonese,Food box,11/30/25,
+"Lopez, Linda",555-4044,"Nov 28, 2024",,7,mandarin,food pantry,"Oct 23, 2026",moved? confirm
+PING LOPEZ,425.555.9728,2022.03.02,98144,four,Chinese,Grocery Delivery,2025.10.18,
+ Luis Smith ,206.555.1977,"Jan 21, 2023",98118,3 people,espanol,FOOD BOX,2024-04-19,no pork
+James  Tran,425-555-2501,2026.05.31,98 125,3 ppl,Spanish,FOOD BOX,,moved? confirm
+mei smith,(206) 555-5861,03/26/2024,98118,1 people,Spa,Hot Meals,12/09/26,
+"Johnson, Luis",+1 425 555 8007,2024.03.15,,1,Mandarin,FOOD BOX,"Dec 04, 2026",moved? confirm
+Minh Hernandez,4255557086,04/28/25,,25,espanol,Hot Meals,"Feb 19, 2026",
+Luis Pham,425.555.1916,"Oct 22, 2025",98118,1,tieng Viet,Grocery Delivery,"Aug 22, 2026",vegetarian
+ Sofia Pham ,555-6539,2026.08.28,98104,7,Spanish,Pantry,2026.11.25,
+Wei  Nguyen,425.555.4841,2026-03-26,9817,four,Cantonese,meal,09/20/2026,
+Wei Smith,425.555.9702,04/18/26,98122,7,Cantonese,hot meals,11/30/2026,
+David Pham,425-555-3503,2023-06-07,98101,3,mandarin,Grocery Delivery,2024.10.11,needs interpreter
+JAMES MARTINEZ,555-7537,2024-02-04,,4 ppl,cantonese,Hot Meals,,
+Wei  Lee,425-555-5460,2026.11.11,98 122,N/A,espanol,FOOD BOX,12/03/2026,
+Ping Martinez,206.555.1750,2025-07-17,98125,3,Vietnamese,FOOD BOX,2026-03-23,needs interpreter
+Luis Huang,(425) 555-2341,08/11/23,98105,1,Viet,FOOD BOX,2023.11.25,
+CARLOS SMITH,,03/14/25,9812,2,Putonghua,Home delivery,2026-03-25,no pork
+ Linda Hernandez ,(206) 555-2776,2026.02.21,98 133,4,Cantonese,delivery,10/19/2026,moved? confirm
+Ana Pham,2065554116,02/25/23,,five,Mandarin,Food box,"Mar 13, 2026",
+jun martinez,555-7878,2022-04-14,98105,4 people,mandarin,FOOD BOX,"Sep 15, 2026",moved? confirm
+Jose Chen,(206) 555-1821,2026-08-25,9813,5,Spa,hot meals,11/25/2026,vegetarian
+"Chen, Ping",4255558238,08/18/22,98 105,25,espanol,Food box,06/10/23,limited mobility
+David  Liu,(425) 555-7078,04/26/23,98125,6,Yue,food pantry,2023-06-03,needs interpreter
+MEI ZHANG,425.555.5397,05/13/2023,98108,3,Viet,Food box,2025.12.02,vegetarian
+ Mei Lopez ,2065559229,07/09/2025,98133,4,english,Hot meal,"Oct 28, 2025",
+"Garcia, Mei",425.555.5892,2024-02-19,98 144,4 ppl,espanol,Hot Meals,"Nov 28, 2025",no pork
+"Lee, Grace",555-3434,2025-09-18,98 105,N/A,espanol,delivery,11/30/26,
+THU WANG,425.555.5438,2025-08-18,98178,25,mandarin,FOOD BOX,2026.08.10,vegetarian
+Sofia Wang,555-7018,"Nov 10, 2023",98 122,25,Mandarin,Pantry,"Jun 10, 2026",
+"Smith, Thu",555-5542,2026-02-08,98118-1234,2,espanol,food pantry,2026-04-13,
+James Tran,4255552501,"Oct 02, 2023",98 125,3 ppl,Spa,food pantry,09/06/24,vegetarian
+ Hao Smith ,+1 206 555 3068,2022-06-19,98105,2 people,Spanish,Pantry,"Jun 01, 2025",limited mobility
+Test Account,,2026-02-01,,,,,,test
+maria liu,555-1132,2022-05-07,,1,,Hot meal,06/15/2026,
+"Lam, Luis",(206) 555-2070,"Jun 22, 2023",98144,5,Chinese,Food box,"Mar 14, 2026",
+Carlos Huang,+1 206 555 1488,08/16/2023,9810,3 ppl,Mandarin,FOOD BOX,,
+ David Lopez ,2065555986,2022-02-14,98105,two,Chinese,Hot Meals,08/26/2023,vegetarian
+Mei Lam,425-555-1282,"Aug 30, 2026",98104,three,Putonghua,FOOD BOX,2026.11.19,limited mobility
+"Huang, Mei",+1 425 555 1536,2026-02-12,98101,4,Mandarin,meal,2026-10-10,
+james hernandez,+1 206 555 3803,01/02/26,,3 ppl,Putonghua,Deliv.,2026-03-20,vegetarian
+wei tran,+1 425 555 2291,05/02/26,98122,3 ppl,Vietnamese,Deliv.,10/16/26,needs interpreter
+mei tran,+1 206 555 7248,11/17/24,98133,0,Spanish,Food box,03/20/2025,
+Hao Chen,,2024.03.31,98122,3,espanol,Home delivery,05/13/2026,
+Jun Hernandez,(206) 555-2876,2024.12.16,98125,6,tieng Viet,Home delivery,02/18/2026,
+Wei Hernandez,555-5543,2025.04.26,9812,five,espanol,FOOD BOX,2026.10.27,
+ Thu Huang ,555-4289,06/29/22,98118,6 ppl,EN,delivery,07/24/2024,moved? confirm
+Jun Johnson,555-5889,"Mar 01, 2024",98125,N/A,espanol,food pantry,2026-12-06,needs interpreter
+Linda Pham,206-555-2229,"Nov 03, 2025",98118,1,cantonese,meal,2026.07.23,limited mobility
+ Sofia Smith ,,2025-08-26,98122,3,Spanish,FOOD BOX,2026.09.28,
+minh huang,,"Dec 06, 2023",98133-1234,,,Hot Meals,2026.09.18,
+Hoa Lopez,4255558749,2024-12-07,98101,four,Cantonese,Pantry,"Apr 14, 2026",moved? confirm
+Linda Huang,4255555552,"Jun 13, 2024",98118,3,english,Home delivery,09/13/26,limited mobility
+TEST,2065550000,2026-01-01,98104,1,English,Food box,,testing
+Hoa  Pham,555-3608,2025.02.16,98101,2,Yue,FOOD BOX,"Jan 02, 2026",no pork
+ Luis Lopez ,2065558708,"Oct 08, 2026",98122,5,EN,Pantry,10/20/2026,
+minh wong,425-555-9785,"Jan 11, 2022",98108,1,Mandarin,food pantry,11/01/2026,limited mobility
+DAVID HUANG,+1 206 555 9548,07/08/24,98125,3,espanol,Hot meal,2026-03-22,limited mobility
+"Hernandez, Ana",206-555-8030,2026.03.04,98122,seven,Spa,Hot Meals,"Aug 23, 2026",
+"Lee, Carlos",,2024.07.01,98118,three,Mandarin,food pantry,08/25/26,moved? confirm
+Thu Tran,2065554138,2024.03.12,98118,25,Chinese,meal,12/03/25,
+Minh Pham,(206) 555-1659,2024-02-04,98104,three,Mandarin,Food box,11/14/2026,
+Carlos  Nguyen,,"Sep 11, 2026",9810,2,Putonghua,meal,,limited mobility
+"Wong, Hao",4255559976,10/14/2022,98105,2,Viet,Hot meal,07/16/25,limited mobility
+Maria,,,,,,,,
+"Zhang, Grace",2065551996,2026.05.27,98105,4,cantonese,Pantry,"Sep 17, 2026",
+David Lam,4255559337,10/10/2024,98101-1234,three,Yue,hot meals,12/30/25,needs interpreter
+Ana Pham,2065554116,"May 14, 2026",98 122,5,Putonghua,Pantry,10/22/26,
+Jose  Nguyen,425.555.5533,05/18/25,98 104,25,Yue,Pantry,2026-06-02,
+ana lee,,06/21/2022,98 105,1,EN,Pantry,04/09/26,
+ Lan Tran ,,2026-01-15,,2,cantonese,Hot meal,11/20/26,needs interpreter
+Sofia  Johnson,(425) 555-8956,"Sep 09, 2022",98105,3,English,food pantry,,vegetarian
+LIN LOPEZ,+1 425 555 3426,09/23/23,98144,2 people,Putonghua,Grocery Delivery,2026-07-13,
+David Nguyen,425.555.7798,04/27/26,98108,six,Putonghua,Food box,2026-06-13,limited mobility
+hao wang,,08/15/25,98133-1234,three,espanol,FOOD BOX,"Jun 06, 2026",
+HAO LOPEZ,4255556280,2025.07.21,98 133,3,Mandarin,FOOD BOX,2026.10.05,vegetarian
+ Ping Garcia ,,2025-01-15,98118,5,,food pantry,12/05/26,
+Thu Lopez,(425) 555-6873,2023-02-25,98108,four,Chinese,meal,2025.09.27,
+Jun Huang,555-2874,2025-11-08,9812,6,Viet,food pantry,11/07/2026,
+Lan  Wong,(206) 555-9889,2022.06.09,98105,4,Mandarin,Hot meal,2027-03-05,vegetarian
+"Chen, Ping",425.555.8238,04/21/2022,98105,3,espanol,Pantry,07/28/2026,
+MEI PHAM,(206) 555-8541,"Aug 04, 2026",98 108,3 people,tieng Viet,Pantry,10/10/2026,limited mobility
+ana martinez,4255554727,2024-12-03,98108,N/A,Yue,hot meals,2026.03.24,
+Carlos Pham,425-555-4241,03/08/2022,,two,Spanish,food pantry,2025-02-16,
+jun pham,4255558953,03/03/26,98118,six,mandarin,Hot Meals,"Aug 22, 2026",vegetarian
+thu liu,555-8657,2025.02.01,98 118,7 ppl,Spa,Deliv.,"Jul 11, 2026",
+Ana Wong,(425) 555-1251,10/25/26,98101-1234,2,Yue,Pantry,2026.12.06,
+David Smith,425.555.2395,10/04/23,98118,two,Spa,Grocery Delivery,08/21/2024,limited mobility
+ Grace Wang ,555-9698,11/03/24,,4,English,Hot Meals,2026.11.04,
+JOSE WANG,206.555.5088,03/06/2022,98125-1234,2 people,Yue,Hot meal,2027-03-05,
+ Wei Chen ,206.555.1152,02/22/2023,98105,7,EN,Food box,"Feb 17, 2025",
+lin martinez,425.555.4611,"Jul 30, 2024",98105,7 ppl,Putonghua,Pantry,10/29/26,
+DAVID HERNANDEZ,206.555.5040,11/07/2024,98101,6,Spanish,Home delivery,12/26/2025,vegetarian
+Sofia  Lam,555-4119,2022.07.30,98104,2 ppl,espanol,delivery,"Jul 15, 2023",
+linda liu,,11/07/24,,5,Mandarin,Hot meal,09/14/2025,
+Lin Liu,555-6272,05/16/2023,98118,25,Spanish,FOOD BOX,2024.03.10,vegetarian
+Sofia Zhang,425-555-6511,"May 31, 2023",98104,5 ppl,Viet,Pantry,2026.10.27,needs interpreter
+"Liu, Jun",,"Dec 08, 2022",98178,7,english,FOOD BOX,"Jul 18, 2025",no pork
+Hao Tran,555-6096,2025.02.28,98104,7,Putonghua,Pantry,2027-03-05,no pork
+Luis  Nguyen,2065556155,09/28/23,98118-1234,5 ppl,Yue,Hot meal,2026.11.17,no pork
+HOA SMITH,206.555.3662,11/28/24,98118,4,mandarin,Grocery Delivery,2025.09.12,
+Hoa  Huang,(425) 555-1887,06/03/2022,,2 people,,Home delivery,12/23/25,
+ Ping Liu ,+1 425 555 4593,04/19/2026,98 118,N/A,Spanish,FOOD BOX,10/12/2026,moved? confirm
+ Luis Garcia ,(425) 555-5712,07/16/2024,98125,6 people,Mandarin,Hot Meals,,
+"Pham, Hao",+1 425 555 4595,2022.04.04,98178,4 ppl,Spa,Grocery Delivery,2027-03-05,needs interpreter
+LAN MARTINEZ,,2026.03.28,98104,3 ppl,tieng Viet,FOOD BOX,2026-10-28,vegetarian

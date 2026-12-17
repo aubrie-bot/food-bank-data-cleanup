@@ -1,0 +1,62 @@
+{
+  "as_of": "2026-12-17",
+  "log": {
+    "raw_rows": 167,
+    "future_pickup_dates_blanked": 6,
+    "household_size_blanked": 26,
+    "test_rows_removed": 2,
+    "empty_rows_removed": 1,
+    "duplicates_merged": 14,
+    "clean_rows": 150
+  },
+  "total_clients": 150,
+  "active_90d": 36,
+  "lapsed_180d": 94,
+  "est_people_served": 547,
+  "avg_household": 3.8,
+  "household_known": 128,
+  "missing": {
+    "phone": 39,
+    "zip": 30,
+    "household_size": 22,
+    "language": 7,
+    "any_flag": 73
+  },
+  "service": {
+    "Food box": 77,
+    "Hot meal": 40,
+    "Home delivery": 33
+  },
+  "service_active": {
+    "Food box": 23,
+    "Hot meal": 10,
+    "Home delivery": 3
+  },
+  "language": {
+    "Mandarin": 45,
+    "Spanish": 38,
+    "Cantonese": 23,
+    "English": 19,
+    "Vietnamese": 18,
+    "Not recorded": 7
+  },
+  "zip": {
+    "Not recorded": 30,
+    "98118": 26,
+    "98105": 19,
+    "98104": 14,
+    "98108": 11,
+    "98125": 11,
+    "98122": 9,
+    "98101": 9
+  },
+  "household_dist": {
+    "1": 10,
+    "2": 21,
+    "3": 36,
+    "4": 23,
+    "5": 13,
+    "6": 11,
+    "7": 14
+  }
+}
