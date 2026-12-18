@@ -3,7 +3,7 @@
 A small end-to-end data project for a fictional nonprofit: take a messy client list and turn it into
 something a program director can act on.
 
-**Interactive walkthrough:** enable GitHub Pages (Settings > Pages > `main` branch, `/docs` folder) and the page is served from `docs/index.html`. It shows each cleaning rule with real examples, lets you filter all 167 rows before and after, and has the final results with a searchable clean list.
+**Live site:** https://aubrie-bot.github.io/food-bank-data-cleanup/ (served from `docs/index.html`). It shows each cleaning rule with real examples, lets you filter all 167 rows before and after, and has the final results with a searchable clean list.
 
 > All data is synthetic and randomly generated. No real people or organizations are represented.
 
@@ -69,6 +69,16 @@ docs/            interactive page (index.html), data/ copies for download, summa
 - Slash-formatted dates are assumed to be US month/day/year.
 - Duplicate detection uses phone, then exact normalized name. Fuzzy name matching is not implemented.
 - The people-served total uses a median fill for unknown household sizes and is an estimate.
+
+## How this was built (AI assistance)
+
+- **My work:** the scenario and what the program director needs to decide, the cleaning rules
+  (what counts as a duplicate, which values are errors, when to blank rather than guess), and the
+  findings and recommendations in the summary and cover note.
+- **AI-assisted:** the Python scripts, the synthetic data generator and the interactive page were
+  drafted with AI coding assistants and checked by me against the audit log and the raw data.
+- **Principle kept throughout:** the pipeline never invents data, and every change is logged so a
+  person can review the rules rather than trust the tool.
 
 ## License
 
