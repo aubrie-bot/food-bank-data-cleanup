@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>From Messy List to Clean Data: Food Bank Case Study</title>
+<meta name="description" content="Interactive walkthrough of cleaning a synthetic food bank client list: every rule, every row before and after, and the final results.">
+<style>
+:root{--bg:#F1F4F6;--panel:#fff;--ink:#1B2A33;--mute:#5F7280;--line:#D8E0E5;--pine:#2F6F5E;--pine-l:#BCD8CF;--pine-xl:#E6F1ED;--warn:#B07A08;--warn-l:#FBF0D5;--bad:#B3402F;--bad-l:#F8E1DD}
+@media (prefers-color-scheme:dark){:root{--bg:#12191E;--panel:#1B252C;--ink:#E6EDF1;--mute:#93A5B1;--line:#2D3B44;--pine:#6FC2A8;--pine-l:#2B4A41;--pine-xl:#1F3430;--warn:#E3B04B;--warn-l:#3A3016;--bad:#EE8D7C;--bad-l:#3F231F}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1040px;margin:0 auto;padding:0 20px 64px}
+header{padding:36px 0 8px}
+h1{font-size:1.75rem;line-height:1.25;margin:0 0 6px}
+h2{font-size:1.25rem;margin:0 0 4px}
+h3{font-size:1rem;margin:0}
+.sub{color:var(--mute);font-size:.9rem;margin:0}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);margin:0 -20px;padding:8px 20px;display:flex;gap:6px;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;font-size:.875rem;padding:4px 12px;border-radius:99px}
+nav a:hover,nav a:focus-visible{background:var(--pine-l);outline:none}
+section.block{margin-top:44px;scroll-margin-top:56px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:18px 20px}
+.lead{font-size:1.15rem;line-height:1.65;max-width:42em;margin:18px 0 0}
+.lead b{color:var(--pine)} .lead .w b{color:var(--warn)}
+/* funnel */
+.funnel{display:grid;gap:8px;margin-top:16px}
+.frow{display:grid;grid-template-columns:12em 1fr 3em;gap:10px;align-items:center;font-size:.875rem}
+.ftrack{height:22px;background:var(--pine-xl);border-radius:3px}
+.ffill{height:100%;background:var(--pine);border-radius:3px}
+.n{text-align:right;font-weight:600}
+/* steps */
+.steps{display:grid;gap:8px;margin-top:14px}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:6px}
+.step button.head{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:2em 1fr auto 1.2em;gap:10px;align-items:center;width:100%;padding:12px 16px}
+.step button.head:focus-visible{outline:2px solid var(--pine);outline-offset:-2px;border-radius:6px}
+.num{width:1.7em;height:1.7em;border-radius:50%;background:var(--pine);color:var(--panel);display:grid;place-items:center;font-size:.8rem;font-weight:700}
+.stat{color:var(--mute);font-size:.8125rem}
+.chev{transition:transform .15s}
+.step.open .chev{transform:rotate(90deg)}
+.body{display:none;padding:2px 16px 16px 52px}
+.step.open .body{display:block}
+.rule{margin:0 0 10px;max-width:46em}
+.ex{display:grid;grid-template-columns:1fr 1.5em 1fr;gap:6px 8px;align-items:center;font-size:.875rem;max-width:40em;margin-bottom:12px}
+.ex code,td code{font:inherit;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.8125rem}
+.ex .b{background:var(--bad-l);padding:3px 8px;border-radius:3px;overflow-wrap:anywhere}
+.ex .a{background:var(--pine-xl);padding:3px 8px;border-radius:3px;overflow-wrap:anywhere}
+.ex .a.blank{background:var(--warn-l)}
+.ex .why{grid-column:1/-1;color:var(--mute);font-size:.75rem;margin:-4px 0 2px 0}
+.btn{font:inherit;font-size:.8125rem;border:1px solid var(--pine);background:transparent;color:var(--pine);padding:4px 12px;border-radius:4px;cursor:pointer;text-decoration:none;display:inline-block}
+.btn:hover,.btn:focus-visible{background:var(--pine);color:var(--panel);outline:none}
+.btn.solid{background:var(--pine);color:var(--panel)}
+/* controls */
+.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:14px 0 10px}
+.controls label{font-size:.8125rem;color:var(--mute)}
+select,input[type=search]{font:inherit;font-size:.875rem;padding:5px 8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:4px}
+.seg{display:inline-flex;border:1px solid var(--pine);border-radius:4px;overflow:hidden}
+.seg button{font:inherit;font-size:.8125rem;border:0;background:transparent;color:var(--pine);padding:5px 12px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--pine);color:var(--panel)}
+.seg button:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
+.count{color:var(--mute);font-size:.8125rem;margin-left:auto}
+/* tables */
+.tw{overflow:auto;border:1px solid var(--line);border-radius:6px;background:var(--panel);max-height:560px}
+table{border-collapse:collapse;width:100%;font-size:.8125rem}
+th{position:sticky;top:0;background:var(--panel);text-align:left;padding:8px 10px;border-bottom:2px solid var(--line);white-space:nowrap;z-index:1}
+td{padding:6px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+td s{color:var(--bad);opacity:.85}
+td .arrow{color:var(--mute);margin:0 4px}
+td.chg{background:var(--pine-xl)} td.blanked{background:var(--warn-l)}
+td.dim,td.mute{color:var(--mute)}
+#ctable td:not(.blanked){white-space:nowrap}
+tr.rm td{background:var(--bad-l)} tr.mg td{opacity:.8}
+.tag{font-size:.6875rem;padding:1px 8px;border-radius:99px;white-space:nowrap;display:inline-block}
+.tag.kept{background:var(--pine-xl);color:var(--pine)}
+.tag.fixed{background:var(--pine-l);color:var(--ink)}
+.tag.merged{background:var(--warn-l);color:var(--warn)}
+.tag.removed_test,.tag.removed_empty{background:var(--bad-l);color:var(--bad)}
+.more{margin:10px 0 0}
+/* charts */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:14px;margin-top:14px}
+.row{display:grid;grid-template-columns:8.5em 1fr 3.4em;gap:10px;align-items:center;margin:7px 0;font-size:.875rem}
+.track{height:12px;background:var(--pine-l);border-radius:2px;position:relative}
+.fill{position:absolute;inset:0 auto 0 0;background:var(--pine);border-radius:2px}.fill.warn{background:var(--warn)}
+.note{color:var(--mute);font-size:.8125rem;margin:2px 0 12px}
+.cols{display:flex;align-items:flex-end;gap:10px;height:150px}
+.col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;font-size:.8125rem}
+.col i{display:block;width:100%;background:var(--pine);border-radius:2px 2px 0 0;margin:3px 0}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.75rem;color:var(--mute);margin-top:8px}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px;background:var(--c)}
+ul.plain{margin:8px 0 0;padding-left:1.1em} ul.plain li{margin:4px 0}
+footer{margin-top:48px;color:var(--mute);font-size:.8125rem}
+a{color:var(--pine)}
+@media (max-width:560px){.frow{grid-template-columns:8em 1fr 2.6em}.body{padding-left:16px}.step button.head{grid-template-columns:2em 1fr 1.2em}.step .stat{display:none}.ex{grid-template-columns:1fr}.ex .ar{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.chev{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>From messy list to clean data</h1>
+<p class="sub">A case study with fully synthetic data from a fictional nonprofit, Evergreen Community Food Bank. No real people are represented.</p>
+<p class="lead" id="lead"></p>
+</header>
+<nav aria-label="Sections">
+<a href="#process">1. The process</a><a href="#explorer">2. Before and after</a><a href="#results">3. Final results</a><a href="#rules">4. Rules and limits</a>
+</nav>
+
+<section class="block" id="process">
+<h2>1. The cleaning process</h2>
+<p class="sub">Ten steps, applied in this order. Open any step to see real examples from the data.</p>
+<div class="card" style="margin-top:14px"><h3>Row count at each stage</h3><div class="funnel" id="funnel"></div></div>
+<div class="steps" id="steps"></div>
+</section>
+
+<section class="block" id="explorer">
+<h2>2. Every row, before and after</h2>
+<p class="sub">All 167 raw rows are here. Green cells were reformatted, amber cells were blanked because the value could not be trusted, and red rows were removed.</p>
+<div class="controls">
+<div class="seg" role="group" aria-label="View"><button data-v="diff" aria-pressed="true">Before and after</button><button data-v="raw" aria-pressed="false">Raw only</button><button data-v="clean" aria-pressed="false">Cleaned only</button></div>
+<label>Show <select id="fStatus"><option value="all">All rows</option><option value="changed">Rows with any change</option><option value="kept">Unchanged rows</option><option value="merged">Merged duplicates</option><option value="removed">Removed rows</option></select></label>
+<label>Changed field <select id="fField"><option value="any">Any</option></select></label>
+<input type="search" id="q" placeholder="Search name or phone" aria-label="Search rows">
+<span class="count" id="rcount"></span>
+</div>
+<div class="tw"><table id="rtable"><thead></thead><tbody></tbody></table></div>
+<p class="more"><button class="btn" id="rmore" hidden>Show more rows</button></p>
+</section>
+
+<section class="block" id="results">
+<h2>3. Final results</h2>
+<p class="sub" id="asof"></p>
+<div class="grid">
+<div class="card"><h3>Service type</h3><p class="note">Dark = picked up in the last 90 days. Light = all clients.</p><div id="svc"></div></div>
+<div class="card"><h3>Primary language</h3><p class="note" id="langnote"></p><div id="lang"></div></div>
+<div class="card"><h3>Top ZIP codes</h3><p class="note">Where clients live, for site and volunteer planning.</p><div id="zip"></div></div>
+<div class="card"><h3>Household size</h3><p class="note" id="hhnote"></p><div class="cols" id="hh"></div></div>
+<div class="card" style="grid-column:1/-1"><h3>Data quality gaps</h3><p class="note">Share of the 150 clean records missing each field. This is the follow-up work list.</p><div id="dq"></div></div>
+</div>
+<h3 style="margin-top:28px">The cleaned list</h3>
+<div class="controls">
+<label>Service <select id="cService"><option value="">All</option></select></label>
+<label>Language <select id="cLang"><option value="">All</option></select></label>
+<label>Status <select id="cAct"><option value="">All</option><option value="True">Picked up in last 90 days</option><option value="False">Not in last 90 days</option></select></label>
+<label><input type="checkbox" id="cFlag"> Needs review only</label>
+<input type="search" id="cq" placeholder="Search name or phone" aria-label="Search clients">
+<span class="count" id="ccount"></span>
+</div>
+<div class="tw"><table id="ctable"><thead></thead><tbody></tbody></table></div>
+<p class="more"><button class="btn" id="cmore" hidden>Show more rows</button>
+<a class="btn solid" href="data/clients_clean.csv" download>Download clean CSV</a>
+<a class="btn" href="data/clients_raw.csv" download>Download raw CSV</a></p>
+</section>
+
+<section class="block" id="rules">
+<h2>4. Rules and limits</h2>
+<div class="card">
+<h3>Principles</h3>
+<ul class="plain">
+<li><b>Never invent data.</b> A value that cannot be read with confidence is blanked and flagged, not guessed.</li>
+<li><b>Every change is traceable.</b> The explorer above shows each raw value next to what it became.</li>
+<li><b>The raw file is never edited.</b> The whole pipeline reruns from it with <code>make all</code>.</li>
+</ul>
+<h3 style="margin-top:16px">Known limits</h3>
+<ul class="plain">
+<li>Slash dates are assumed to be US month/day/year. Any entered day/month/year would be misread.</li>
+<li>Duplicates are matched on phone, then on exact name. Two registrations with different name spellings and no phone will not be merged.</li>
+<li>The people-served estimate fills unknown household sizes with the median, so treat it as an estimate.</li>
+</ul>
+</div>
+</section>
+<footer>Source code, scripts and the handoff note are in the repository. Everything on this page is built from the pipeline output by <code>scripts/build_site.py</code>.</footer>
+</main>
+<script>
+const D=/*__DATA__*/null, S=D.summary, T=S.total_clients;
+const $=(id)=>document.getElementById(id), esc=(s)=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const pct=(n)=>Math.round(n/T*100);
+// lead + funnel
+$("lead").innerHTML=`A volunteer-maintained export of <b>${S.log.raw_rows}</b> rows became <b>${T}</b> real clients. Only <b>${S.active_90d}</b> (${pct(S.active_90d)}%) picked up in the last 90 days, and <span class="w"><b>${pct(S.missing.phone)}%</b> have no usable phone number</span>, so the current process cannot reach them.`;
+const fmax=D.funnel[0][1];
+$("funnel").innerHTML=D.funnel.map(([k,v])=>`<div class="frow"><span>${k}</span><div class="ftrack"><div class="ffill" style="width:${v/fmax*100}%"></div></div><span class="n">${v}</span></div>`).join("");
+// steps
+const FIELDS=["name","phone","zip","household_size","primary_language","service_type","join_date","last_pickup","notes"];
+$("steps").innerHTML=D.steps.map((s,i)=>`<div class="step" id="st-${s.id}"><button class="head" aria-expanded="false" aria-controls="sb-${s.id}"><span class="num">${i+1}</span><span><b>${esc(s.title)}</b></span><span class="stat">${esc(s.stat)}</span><span class="chev" aria-hidden="true">&#9656;</span></button><div class="body" id="sb-${s.id}"><p class="rule">${esc(s.rule)}</p>${s.ex.length?`<div class="ex">${s.ex.map(([a,b,w])=>`<span class="b"><code>${esc(a)}</code></span><span class="ar" aria-hidden="true">&rarr;</span><span class="a${b==="(blank)"?" blank":""}"><code>${esc(b)}</code></span>${w?`<span class="why">Blanked: ${esc(w)}</span>`:""}`).join("")}</div>`:""}${s.field?`<button class="btn" data-field="${s.field}">See these in the table</button>`:s.id==="remove"?`<button class="btn" data-status="removed">See these in the table</button>`:s.id==="dedupe"?`<button class="btn" data-status="merged">See these in the table</button>`:""}</div></div>`).join("");
+document.querySelectorAll(".step button.head").forEach(b=>b.addEventListener("click",()=>{const st=b.parentElement,o=st.classList.toggle("open");b.setAttribute("aria-expanded",o)}));
+document.querySelectorAll(".step .btn").forEach(b=>b.addEventListener("click",()=>{
+  if(b.dataset.field){$("fField").value=b.dataset.field;$("fStatus").value="all"}
+  if(b.dataset.status){$("fStatus").value=b.dataset.status;$("fField").value="any"}
+  renderRows(true);$("explorer").scrollIntoView()}));
+// explorer
+const LAB=D.labels;
+LAB.slice(0,8).forEach((l,i)=>{const o=document.createElement("option");o.value=FIELDS[i];o.textContent=l;$("fField").appendChild(o)});
+let view="diff",shown=40;
+const STAT={kept:"Unchanged",fixed:"Reformatted",merged:"Merged duplicate",removed_test:"Removed: test",removed_empty:"Removed: empty"};
+$("rtable").tHead.innerHTML=`<tr><th>Row</th><th>Result</th>${LAB.map(l=>`<th>${l}</th>`).join("")}</tr>`;
+function cell(r,j){
+  const a=r.raw[j],b=r.clean[j];
+  if(view==="raw")return `<td>${esc(a)||'<span class="mute">&mdash;</span>'}</td>`;
+  if(r.status.startsWith("removed")&&view==="clean")return `<td class="mute">&mdash;</td>`;
+  if(view==="clean")return `<td>${esc(b)||'<span class="mute">&mdash;</span>'}</td>`;
+  if(!r.chg[j])return `<td>${esc(b)||'<span class="mute">&mdash;</span>'}</td>`;
+  if(b==="")return `<td class="blanked" title="${esc(r.why[j])}"><s>${esc(a)}</s> <span class="arrow">&rarr;</span><em>blank</em><div class="mute" style="font-size:.6875rem">${esc(r.why[j])}</div></td>`;
+  return `<td class="chg"><s>${esc(a)}</s><span class="arrow">&rarr;</span>${esc(b)}</td>`;
+}
+function filtered(){
+  const st=$("fStatus").value,f=$("fField").value,q=$("q").value.trim().toLowerCase();
+  return D.rows.filter(r=>{
+    if(st==="changed"&&!(r.status==="fixed"))return false;
+    if(st==="kept"&&r.status!=="kept")return false;
+    if(st==="merged"&&r.status!=="merged")return false;
+    if(st==="removed"&&!r.status.startsWith("removed"))return false;
+    if(f!=="any"&&!(r.chg[FIELDS.indexOf(f)]&&!r.status.startsWith("removed")))return false;
+    if(q&&!(r.raw[0]+" "+r.clean[0]+" "+r.raw[1]+" "+r.clean[1]).toLowerCase().includes(q))return false;
+    return true});
+}
+function renderRows(reset){
+  if(reset)shown=40;
+  const rows=filtered();
+  $("rtable").tBodies[0].innerHTML=rows.slice(0,shown).map(r=>`<tr class="${r.status.startsWith("removed")?"rm":r.status==="merged"?"mg":""}"><td>${r.id}</td><td><span class="tag ${r.status}">${STAT[r.status]}</span>${r.into?`<div class="mute" style="font-size:.6875rem">into row ${r.into}</div>`:""}</td>${FIELDS.map((_,j)=>cell(r,j)).join("")}</tr>`).join("")||`<tr><td colspan="11" class="mute">No rows match these filters.</td></tr>`;
+  $("rcount").textContent=`${Math.min(shown,rows.length)} of ${rows.length} rows`;
+  $("rmore").hidden=rows.length<=shown;
+}
+document.querySelectorAll(".seg button").forEach(b=>b.addEventListener("click",()=>{view=b.dataset.v;document.querySelectorAll(".seg button").forEach(x=>x.setAttribute("aria-pressed",x===b));renderRows()}));
+["fStatus","fField"].forEach(id=>$(id).addEventListener("change",()=>renderRows(true)));
+$("q").addEventListener("input",()=>renderRows(true));
+$("rmore").addEventListener("click",()=>{shown+=60;renderRows()});
+renderRows(true);
+// results charts
+$("asof").textContent=`Data as of ${S.as_of}. ${T} clients, roughly ${S.est_people_served} household members (estimate).`;
+const ordered=(o)=>Object.entries(o).sort((a,b)=>(a[0]==="Not recorded")-(b[0]==="Not recorded")||b[1]-a[1]);
+const bars=(id,o)=>{const m=Math.max(...Object.values(o));$(id).innerHTML=ordered(o).map(([k,v])=>`<div class="row"><span>${k}</span><div class="track"><div class="fill" style="width:${v/m*100}%"></div></div><span class="n">${v}</span></div>`).join("")};
+const mx=Math.max(...Object.values(S.service));
+$("svc").innerHTML=Object.keys(S.service).map(k=>{const a=S.service_active[k]||0,t=S.service[k];return `<div class="row"><span>${k}</span><div class="track" style="width:${t/mx*100}%"><div class="fill" style="width:${a/t*100}%"></div></div><span class="n">${a}/${t}</span></div>`}).join("");
+bars("lang",S.language);$("langnote").textContent=`${S.missing.language} clients have no language recorded; ask at next contact.`;
+bars("zip",S.zip);
+const hm=Math.max(...Object.values(S.household_dist));
+$("hh").innerHTML=Object.entries(S.household_dist).map(([k,v])=>`<div class="col"><span>${v}</span><i style="height:${v/hm*100}%"></i><span>${k}</span></div>`).join("");
+$("hhnote").textContent=`Known for ${S.household_known} of ${T} clients; the rest were blank or implausible (for example 25).`;
+$("dq").innerHTML=[["Phone",S.missing.phone],["ZIP",S.missing.zip],["Household size",S.missing.household_size],["Language",S.missing.language],["Any flag",S.missing.any_flag]].map(([k,v])=>`<div class="row"><span>${k}</span><div class="track"><div class="fill warn" style="width:${v/T*100}%"></div></div><span class="n">${pct(v)}%</span></div>`).join("");
+// clean table
+const C=D.clean,ci=(n)=>C.cols.indexOf(n);
+const uniq=(n)=>[...new Set(C.rows.map(r=>r[ci(n)]).filter(Boolean))].sort();
+uniq("service_type").forEach(v=>$("cService").add(new Option(v,v)));
+uniq("primary_language").forEach(v=>$("cLang").add(new Option(v,v)));
+const CC=["name","phone","zip","household_size","primary_language","service_type","join_date","last_pickup","active_last_90d","needs_review"];
+const CL=["Name","Phone","ZIP","Household","Language","Service","Joined","Last pickup","Active 90d","Needs review"];
+$("ctable").tHead.innerHTML=`<tr>${CL.map(l=>`<th>${l}</th>`).join("")}</tr>`;
+let cshown=40;
+function cfiltered(){
+  const s=$("cService").value,l=$("cLang").value,a=$("cAct").value,f=$("cFlag").checked,q=$("cq").value.trim().toLowerCase();
+  return C.rows.filter(r=>(!s||r[ci("service_type")]===s)&&(!l||r[ci("primary_language")]===l)&&(!a||r[ci("active_last_90d")]===a)&&(!f||r[ci("needs_review")])&&(!q||(r[0]+" "+r[1]).toLowerCase().includes(q)));
+}
+function renderClean(reset){
+  if(reset)cshown=40;const rows=cfiltered();
+  $("ctable").tBodies[0].innerHTML=rows.slice(0,cshown).map(r=>`<tr>${CC.map(c=>{const v=r[ci(c)];return c==="active_last_90d"?`<td>${v==="True"?"Yes":"No"}</td>`:c==="needs_review"&&v?`<td class="blanked">${esc(v)}</td>`:`<td>${esc(v)||'<span class="mute">&mdash;</span>'}</td>`}).join("")}</tr>`).join("")||`<tr><td colspan="10" class="mute">No clients match these filters.</td></tr>`;
+  $("ccount").textContent=`${Math.min(cshown,rows.length)} of ${rows.length} clients`;$("cmore").hidden=rows.length<=cshown;
+}
+["cService","cLang","cAct","cFlag"].forEach(id=>$(id).addEventListener("change",()=>renderClean(true)));
+$("cq").addEventListener("input",()=>renderClean(true));
+$("cmore").addEventListener("click",()=>{cshown+=60;renderClean()});
+renderClean(true);
+</script>
+</body>
+</html>

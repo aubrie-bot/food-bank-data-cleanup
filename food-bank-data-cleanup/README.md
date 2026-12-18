@@ -3,7 +3,7 @@
 A small end-to-end data project for a fictional nonprofit: take a messy client list and turn it into
 something a program director can act on.
 
-**Live dashboard:** enable GitHub Pages (Settings > Pages > `main` branch, `/docs` folder) and it is served from `docs/index.html`.
+**Interactive walkthrough:** enable GitHub Pages (Settings > Pages > `main` branch, `/docs` folder) and the page is served from `docs/index.html`. It shows each cleaning rule with real examples, lets you filter all 167 rows before and after, and has the final results with a searchable clean list.
 
 > All data is synthetic and randomly generated. No real people or organizations are represented.
 
@@ -27,7 +27,7 @@ The export has 167 rows with the usual problems:
 | 2. Clean it, with an audit log | [`data/clean/clients_clean.csv`](data/clean/clients_clean.csv) |
 | 3. Summarize findings | [`docs/summary.md`](docs/summary.md) |
 | 4. Write the note to the director | [`docs/cover_letter.md`](docs/cover_letter.md) |
-| 5. Build a dashboard | [`docs/index.html`](docs/index.html) |
+| 5. Build an interactive page with the process and results | [`docs/index.html`](docs/index.html) |
 | 6. Write the handoff | [`docs/handoff.md`](docs/handoff.md) |
 
 ## Key results
@@ -50,7 +50,7 @@ The export has 167 rows with the usual problems:
 pip install -r requirements.txt
 python scripts/generate_raw_data.py   # optional: regenerate the synthetic input (seeded)
 python scripts/clean_data.py
-python scripts/build_dashboard.py
+python scripts/build_site.py
 ```
 
 Or `make all`.
@@ -60,8 +60,8 @@ Or `make all`.
 ```
 data/raw/        original synthetic export (never edited)
 data/clean/      cleaned list and summary.json
-scripts/         generator, cleaner, dashboard builder + template
-docs/            summary, cover note, handoff, dashboard (index.html)
+scripts/         generator, cleaner, site builder + HTML template
+docs/            interactive page (index.html), data/ copies for download, summary, cover note, handoff
 ```
 
 ## Limitations

@@ -9,7 +9,7 @@ Updated 2026-12-17. Read this first if you are taking over the list.
 | `data/raw/clients_raw.csv` | Original export. Never edit. |
 | `data/clean/clients_clean.csv` | Current working list. |
 | `data/clean/summary.json` | Numbers behind the dashboard. |
-| `docs/index.html` | Dashboard, rebuilt by script. |
+| `docs/index.html` | Interactive walkthrough and results, rebuilt by script. |
 | `scripts/` | Everything needed to reproduce the above. |
 
 ## How to refresh
@@ -17,7 +17,7 @@ Updated 2026-12-17. Read this first if you are taking over the list.
 ```bash
 pip install -r requirements.txt
 python scripts/clean_data.py       # raw -> clean + summary.json
-python scripts/build_dashboard.py  # summary.json -> docs/index.html
+python scripts/build_site.py       # raw + clean -> docs/index.html and docs/data/
 ```
 
 ## Rules the cleaning applies
